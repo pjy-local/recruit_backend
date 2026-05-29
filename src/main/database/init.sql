@@ -21,6 +21,7 @@ CREATE TABLE jobs (
     is_featured  BOOLEAN NOT NULL DEFAULT FALSE,
     posted_at    TIMESTAMPTZ NOT NULL DEFAULT NOW(),
     deadline     DATE
+    deadline1     DATE
 );
 
 CREATE INDEX idx_jobs_featured ON jobs(is_featured) WHERE is_featured = TRUE;
